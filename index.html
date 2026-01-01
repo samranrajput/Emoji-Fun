@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+`    <title>Emoji Fun</title>
+  </head>
+  <body>
+    <h1 style="color: darkblue; text-align: center">Emoji Fun</h1>
+    <p id="emoji" style="font-size: 150px; text-align: center">🥺</p>
+    <div style="display: flex; justify-content: center">
+      <input
+        type="range"
+        name="range"
+        id="range"
+        min="0"
+        max="24"
+        value="0"
+        required
+        oninput="emoji.innerText = ['😩', '😫', '😖', '😣', '☹️','🙁','😕','😟','😔','😞','😌','🙂','😇','☺️','😊','😃','😄','😁','😅','😂','🤣','😛','😝'
+            ,'😝','🤪'][this.value]"
+      />
+    </div>
+  </body>
+</html>
